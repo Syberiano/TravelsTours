@@ -1,4 +1,10 @@
 {
+  "scripts": {
+    "dev": "cd \"Travels Tour\" && npm run dev --",
+    "build": "cd \"Travels Tour\" && npm run build --",
+    "lint": "cd \"Travels Tour\" && npm run lint --",
+    "preview": "cd \"Travels Tour\" && npm run preview --"
+  },
   "dependencies": {
     "vite": "^8.0.10"
   }
